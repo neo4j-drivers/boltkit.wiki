@@ -1,4 +1,13 @@
-This page contains a list of community drivers.
+This page contains a list of drivers.
+
+# Official Drivers
+
+- Java
+- Python
+- JavaScript
+- .NET
+
+# Community Drivers
 
 ## Erlang/Elixir
 - [Boltex](https://github.com/mschae/boltex) by Michael Schaefermeyer (WIP)
@@ -6,6 +15,9 @@ This page contains a list of community drivers.
 
 ## Go
 - [Bolt driver for Go](https://github.com/johnnadratowski/golang-neo4j-bolt-driver) by John Nadratowski
+
+## Haskell
+- [hasbolt](https://hackage.haskell.org/package/hasbolt)
 
 ## PHP
 - [Neo4j Bolt PHP](https://github.com/graphaware/neo4j-bolt-php) by [GraphAware](http://graphaware.com/) (stable)
